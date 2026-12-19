@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:07:32+00:00",
+  "updated": "2026-12-19T14:53:12+00:00",
   "stations": {
     "https://streaming.live365.com/a05963": {
       "name": "iROCK109",
@@ -80,8 +80,8 @@
     },
     "https://www.radios.com.br/play/playlist/55371/listen-radio.pls": {
       "name": "Rádio MAXXTRO",
-      "status": "OK",
-      "since": null,
+      "status": "DOWN",
+      "since": "2026-12-19",
       "daysDown": 0,
       "lastChecked": "2026-12-19"
     },
