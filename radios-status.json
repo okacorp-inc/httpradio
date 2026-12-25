@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:06:03+00:00",
+  "updated": "2026-12-25T16:16:19+00:00",
   "stations": {
     "https://streaming.live365.com/a05963": {
       "name": "iROCK109",
@@ -108,8 +108,8 @@
     },
     "https://www.radios.com.br/play/playlist/13270/listen-radio.pls": {
       "name": "FURB FM",
-      "status": "OK",
-      "since": null,
+      "status": "DOWN",
+      "since": "2026-12-25",
       "daysDown": 0,
       "lastChecked": "2026-12-25"
     },
