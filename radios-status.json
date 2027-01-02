@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:49:49+00:00",
+  "updated": "2027-01-02T15:59:55+00:00",
   "stations": {
     "https://streaming.live365.com/a05963": {
       "name": "iROCK109",
@@ -38,15 +38,15 @@
     },
     "https://somafm.com/covers.pls": {
       "name": "SomaFM Covers",
-      "status": "OK",
-      "since": null,
+      "status": "DOWN",
+      "since": "2027-01-02",
       "daysDown": 0,
       "lastChecked": "2027-01-02"
     },
     "https://somafm.com/metal.pls": {
       "name": "SomaFM Metal Detector",
-      "status": "OK",
-      "since": null,
+      "status": "DOWN",
+      "since": "2027-01-02",
       "daysDown": 0,
       "lastChecked": "2027-01-02"
     },
@@ -164,8 +164,8 @@
     },
     "https://somafm.com/bootliquor.pls": {
       "name": "SomaFM Boot Liquor",
-      "status": "OK",
-      "since": null,
+      "status": "DOWN",
+      "since": "2027-01-02",
       "daysDown": 0,
       "lastChecked": "2027-01-02"
     }
